@@ -43,6 +43,8 @@ serviceAccountKey.json
 *.gif
 *.mp4
 *.webm
+# README에 쓰는 재평가 그림은 예외
+!reeval/figures/*.png
 
 # large files
 opticalflowExcel.ipynb
