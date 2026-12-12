@@ -2,6 +2,8 @@
 
 Firebase에 모인 게임 플레이 영상을 입력으로 받아, 두 가지 컴퓨터 비전 파이프라인(Optical Flow 기반 에임 추적 + 색상/ROI 기반 헤드샷·명중 이벤트 감지)에서 특징을 추출하고, XGBoost로 플레이어가 AI인지 사람인지 분류합니다. SHAP으로 모델 예측 근거를 해석합니다.
 
+![전체 워크플로: 게임 시뮬레이션 → 데이터 수집·전처리 → AI 학습·분석](docs/workflow.png)
+
 ## 관련 레포지토리
 - KwangWick(직접 만든 게임): 사람/AI 플레이 영상과 메타데이터 수집
   - https://github.com/kaleido429/KwangWick

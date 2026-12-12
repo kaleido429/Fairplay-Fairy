@@ -45,6 +45,8 @@ serviceAccountKey.json
 *.webm
 # README에 쓰는 재평가 그림은 예외
 !reeval/figures/*.png
+# README 상단 워크플로 그림도 예외
+!docs/*.png
 
 # large files
 opticalflowExcel.ipynb
